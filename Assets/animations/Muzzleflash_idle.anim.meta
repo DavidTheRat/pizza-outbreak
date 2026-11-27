@@ -1,5 +1,7 @@
 fileFormatVersion: 2
 guid: 6e03ceece9cb84e48b43a3fe606542c2
+labels:
+- Effect
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 7400000

@@ -1,7 +1,6 @@
 using TopDown.Movement;
 using Unity.VisualScripting;
 using UnityEngine;
-using UnityEngine.Animations;
 using UnityEngine.InputSystem;
 namespace TopDown.Movement
 {
@@ -24,7 +23,8 @@ namespace TopDown.Movement
         private void Update()
         {
             mousePos = mainCam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
-            Vector3 rotaion = mousePos - transform.position;
+            Vector3 vector3 = mousePos - transform.position;
+            Vector3 rotaion = vector3;
             float angle = Mathf.Atan2(rotaion.y, rotaion.x) * Mathf.Rad2Deg;
             transform.rotation = Quaternion.Euler(0, 0, angle-90);
         }

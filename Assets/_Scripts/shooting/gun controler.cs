@@ -30,12 +30,12 @@ namespace TopDown.Shooting
             muzzleflashAnimator.SetTrigger("Shoot");
             cooldownTimer = 0f;
         }
-
+        #region Input
         private void onshoot()
         {
             Shoot();
         }
-
+        #endregion
     }
- 
+
 }
